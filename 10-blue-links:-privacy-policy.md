@@ -1,0 +1,1 @@
+Extension "10 blue links" doesn't use any data, nor transfers your data, specially browing history, to any host, neither analyzes any of your inputs.
